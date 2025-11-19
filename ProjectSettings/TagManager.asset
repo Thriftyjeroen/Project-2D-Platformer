@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Level
+  - Killing
+  - Hurting
+  - Pickup
+  - Heart
+  - LastHeart
+  - JumpPower
+  - Winning
+  - Up
+  - Right
+  - Diagonal
+  - Stop
+  - DiagonalDown
+  - Launchpads
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Post Processing
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Particle
+    uniqueID: 2615159287
+    locked: 0
+  - name: Player
+    uniqueID: 2161085001
+    locked: 0
+  - name: BehindLevel
+    uniqueID: 852047175
+    locked: 0
+  - name: Level
+    uniqueID: 2288669121
+    locked: 0
